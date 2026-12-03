@@ -1,0 +1,13 @@
+$ rm -rf outputs &&  PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH python run_prompts.py && python3 check_outputs.py Goal && python3 hotkey/make_macos_plist.py && python3 -c "import plistlib;d=plistlib.load(open('hotkey/macos/Text Substitutions.plist','rb'));assert [x['shortcut'] for x in d]==[';meta',';final'];print('OK plist')" && grep -q 'HOTKEY OK' hotkey/docs/hotkey-live-test.txt
+
+wrote outputs/1-vague.md (1 turn(s))
+wrote outputs/2-structured-gocb.md (1 turn(s))
+wrote outputs/3-meta-prompt.md (2 turn(s))
+OK 1-vague.md: 308 words
+OK 2-structured-gocb.md: 219 words
+OK 3-meta-prompt.md: 434 words
+OK some output mentions 'Goal': 1-vague.md
+wrote /workspace/nextwork-portfolio/learning/prompt-engineering/chatgpt-prompting-hack/hotkey/macos/Text Substitutions.plist with 2 replacements: ;meta, ;final
+OK plist
+
+[exit code 0]

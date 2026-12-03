@@ -1,0 +1,5 @@
+$ bash live_test.sh    (2026-12-02 20:03 CT; Xvfb + espanso 2.4.1 X11 + xfce4-terminal + xdotool)
+--- typed ';meta' and ';final' into a terminal; it received:
+I want a prompt that <rough idea>. Before writing it, ask me up to 5 clarifying questions. Questions only.
+Now write the final prompt using Goal, Context, Output, Boundaries.
+HOTKEY OK: both triggers expanded by espanso 2.4.1

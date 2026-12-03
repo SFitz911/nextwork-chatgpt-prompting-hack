@@ -1,0 +1,4 @@
+# Type the expansion keystroke by keystroke so it works in terminals too (no clipboard paste).
+backend: Inject
+show_notifications: false
+show_icon: false

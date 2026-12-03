@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>phrase</key>
+		<string>I want a prompt that &lt;rough idea&gt;. Before writing it, ask me up to 5 clarifying questions. Questions only.</string>
+		<key>shortcut</key>
+		<string>;meta</string>
+	</dict>
+	<dict>
+		<key>phrase</key>
+		<string>Now write the final prompt using Goal, Context, Output, Boundaries.</string>
+		<key>shortcut</key>
+		<string>;final</string>
+	</dict>
+</array>
+</plist>
